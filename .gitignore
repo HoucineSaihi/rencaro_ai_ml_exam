@@ -1,0 +1,6 @@
+# Environnement Python local (à recréer avec requirements.txt)
+.venv/
+
+# Fichiers temporaires
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,10 @@
+modele,accuracy,F1,AUC,Hit@3
+XGBoost,0.962,0.251,0.915,67.7
+Vote,0.961,0.145,0.909,66.2
+Random Forest,0.962,0.174,0.904,65.7
+Stacking,0.962,0.33,0.91,65.2
+Régression logistique,0.959,0.048,0.843,58.6
+KNN,0.959,0.005,0.846,57.4
+Arbre de décision,0.96,0.276,0.846,50.6
+Référence : les moins chers,,,,35.3
+Référence : au hasard,,,,15.0

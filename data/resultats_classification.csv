@@ -1,0 +1,6 @@
+modele,accuracy,F1,AUC,Hit@3
+Régression logistique,0.959,0.048,0.843,58.6
+Arbre de décision,0.96,0.276,0.846,50.6
+KNN,0.959,0.005,0.846,57.4
+Référence : au hasard,,,,15.0
+Référence : les moins chers,,,,35.3

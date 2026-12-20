@@ -1,0 +1,36 @@
+id,make,model,categorie,places,portes,coffre_litres,carburant,transmission,prix_jour_dt,jours_min,jours_max
+1,Kia,Picanto,Citadine,5,5,255,essence,manuelle,70,1,30
+2,Hyundai,Grand i10,Citadine,5,5,252,essence,manuelle,75,1,30
+3,Suzuki,Swift,Citadine,5,5,265,essence,automatique,95,1,30
+4,Toyota,Yaris,Citadine,5,5,286,hybride,automatique,120,2,30
+5,Peugeot,208,Citadine,5,5,311,essence,manuelle,95,1,30
+6,Renault,Clio,Citadine,5,5,391,essence,manuelle,90,1,60
+7,Volkswagen,Polo,Citadine,5,5,351,essence,automatique,115,2,30
+8,Seat,Ibiza,Citadine,5,5,355,diesel,manuelle,100,1,30
+9,Renault,Symbol,Berline,5,4,510,essence,manuelle,95,1,60
+10,Dacia,Logan,Berline,5,4,528,diesel,manuelle,100,1,60
+11,Peugeot,301,Berline,5,4,506,diesel,manuelle,110,2,30
+12,Fiat,Tipo,Berline,5,4,520,diesel,manuelle,115,2,30
+13,Skoda,Octavia,Berline,5,5,600,diesel,automatique,180,2,30
+14,Toyota,Corolla,Berline,5,4,471,hybride,automatique,170,2,30
+15,Volkswagen,Passat,Berline,5,4,586,diesel,automatique,230,3,30
+16,Mercedes,Classe C,Luxe,5,4,455,diesel,automatique,340,3,15
+17,BMW,Série 3,Luxe,5,4,480,diesel,automatique,350,3,15
+18,Audi,A4,Luxe,5,4,,diesel,automatique,320,3,15
+19,Dacia,Duster,SUV,5,5,445,diesel,manuelle,150,2,30
+20,Renault,Captur,SUV,5,5,422,essence,automatique,160,2,30
+21,Peugeot,2008,SUV,5,5,434,essence,automatique,165,2,30
+22,Hyundai,Creta,SUV,5,5,,essence,automatique,170,2,30
+23,Kia,Seltos,SUV,5,5,433,essence,automatique,175,2,30
+24,Kia,Sportage,SUV,5,5,591,diesel,automatique,240,3,30
+25,Hyundai,Tucson,SUV,5,5,620,diesel,automatique,250,3,30
+26,Toyota,RAV4,SUV,5,5,580,hybride,automatique,280,3,21
+27,Citroën,Berlingo,Familiale,5,5,775,diesel,manuelle,140,2,30
+28,Peugeot,Rifter,Familiale,5,5,775,diesel,manuelle,145,2,30
+29,Dacia,Lodgy,Familiale,7,5,207,diesel,manuelle,155,2,30
+30,Dacia,Jogger,Familiale,7,5,160,essence,manuelle,165,2,30
+31,Kia,Carnival,Familiale,7,5,627,diesel,automatique,330,3,21
+32,Suzuki,Jimny,4x4,4,3,85,essence,manuelle,160,2,15
+33,Jeep,Wrangler,4x4,5,5,533,essence,automatique,380,3,15
+34,Toyota,Land Cruiser Prado,4x4,5,5,620,diesel,automatique,420,3,21
+35,Mitsubishi,Pajero,4x4,5,5,660,diesel,automatique,350,3,21

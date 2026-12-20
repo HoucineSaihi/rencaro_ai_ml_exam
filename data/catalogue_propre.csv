@@ -1,0 +1,36 @@
+id,make,model,categorie,places,portes,coffre_litres,carburant,transmission,prix_jour_dt,jours_min,jours_max,coffre_estime
+1,Kia,Picanto,Citadine,5,5,255.0,essence,manuelle,70,1,30,False
+2,Hyundai,Grand i10,Citadine,5,5,252.0,essence,manuelle,75,1,30,False
+3,Suzuki,Swift,Citadine,5,5,265.0,essence,automatique,95,1,30,False
+4,Toyota,Yaris,Citadine,5,5,286.0,hybride,automatique,120,2,30,False
+5,Peugeot,208,Citadine,5,5,311.0,essence,manuelle,95,1,30,False
+6,Renault,Clio,Citadine,5,5,391.0,essence,manuelle,90,1,60,False
+7,Volkswagen,Polo,Citadine,5,5,351.0,essence,automatique,115,2,30,False
+8,Seat,Ibiza,Citadine,5,5,355.0,diesel,manuelle,100,1,30,False
+9,Renault,Symbol,Berline,5,4,510.0,essence,manuelle,95,1,60,False
+10,Dacia,Logan,Berline,5,4,528.0,diesel,manuelle,100,1,60,False
+11,Peugeot,301,Berline,5,4,506.0,diesel,manuelle,110,2,30,False
+12,Fiat,Tipo,Berline,5,4,520.0,diesel,manuelle,115,2,30,False
+13,Skoda,Octavia,Berline,5,5,600.0,diesel,automatique,180,2,30,False
+14,Toyota,Corolla,Berline,5,4,471.0,hybride,automatique,170,2,30,False
+15,Volkswagen,Passat,Berline,5,4,586.0,diesel,automatique,230,3,30,False
+16,Mercedes,Classe C,Luxe,5,4,455.0,diesel,automatique,340,3,15,False
+17,BMW,Série 3,Luxe,5,4,480.0,diesel,automatique,350,3,15,False
+18,Audi,A4,Luxe,5,4,467.5,diesel,automatique,320,3,15,True
+19,Dacia,Duster,SUV,5,5,445.0,diesel,manuelle,150,2,30,False
+20,Renault,Captur,SUV,5,5,422.0,essence,automatique,160,2,30,False
+21,Peugeot,2008,SUV,5,5,434.0,essence,automatique,165,2,30,False
+22,Hyundai,Creta,SUV,5,5,445.0,essence,automatique,170,2,30,True
+23,Kia,Seltos,SUV,5,5,433.0,essence,automatique,175,2,30,False
+24,Kia,Sportage,SUV,5,5,591.0,diesel,automatique,240,3,30,False
+25,Hyundai,Tucson,SUV,5,5,620.0,diesel,automatique,250,3,30,False
+26,Toyota,RAV4,SUV,5,5,580.0,hybride,automatique,280,3,21,False
+27,Citroën,Berlingo,Familiale,5,5,775.0,diesel,manuelle,140,2,30,False
+28,Peugeot,Rifter,Familiale,5,5,775.0,diesel,manuelle,145,2,30,False
+29,Dacia,Lodgy,Familiale,7,5,207.0,diesel,manuelle,155,2,30,False
+30,Dacia,Jogger,Familiale,7,5,160.0,essence,manuelle,165,2,30,False
+31,Kia,Carnival,Familiale,7,5,627.0,diesel,automatique,330,3,21,False
+32,Suzuki,Jimny,4x4,4,3,85.0,essence,manuelle,160,2,15,False
+33,Jeep,Wrangler,4x4,5,5,533.0,essence,automatique,380,3,15,False
+34,Toyota,Land Cruiser Prado,4x4,5,5,620.0,diesel,automatique,420,3,21,False
+35,Mitsubishi,Pajero,4x4,5,5,660.0,diesel,automatique,350,3,21,False
