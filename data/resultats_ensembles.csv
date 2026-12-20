@@ -1,10 +1,10 @@
-modele,accuracy,F1,AUC,Hit@3
-XGBoost,0.962,0.251,0.915,67.7
-Vote,0.961,0.145,0.909,66.2
-Random Forest,0.962,0.174,0.904,65.7
-Stacking,0.962,0.33,0.91,65.2
-Régression logistique,0.959,0.048,0.843,58.6
-KNN,0.959,0.005,0.846,57.4
-Arbre de décision,0.96,0.276,0.846,50.6
-Référence : les moins chers,,,,35.3
-Référence : au hasard,,,,15.0
+modele,accuracy,F1,AUC,Hit@3,Precision@3
+Stacking,0.96,0.297,0.909,64.2,0.214
+Vote,0.96,0.099,0.908,63.9,0.213
+XGBoost,0.961,0.276,0.912,63.7,0.212
+Random Forest,0.961,0.143,0.904,62.9,0.21
+KNN,0.959,0.0,0.853,57.1,0.19
+Arbre de décision,0.959,0.268,0.831,54.1,0.18
+Régression logistique,0.958,0.019,0.827,51.9,0.173
+Référence : les moins chers,,,,34.3,0.114
+Référence : au hasard,,,,19.5,0.065
